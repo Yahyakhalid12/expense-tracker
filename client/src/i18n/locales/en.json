@@ -1,0 +1,149 @@
+{
+  "settings": {
+    "title": "Application Settings",
+    "subtitle": "Customize your expense tracker experience",
+    "sections": {
+      "language": "Language",
+      "currency": "Currency",
+      "timezone": "Time Zone",
+      "appearance": "Appearance",
+      "dateFormat": "Date Format",
+      "numberFormat": "Number Format",
+      "defaultView": "Default View",
+      "notifications": "Notifications",
+      "privacy": "Privacy & Data",
+      "dataManagement": "Data Management",
+      "about": "About"
+    },
+    "language": {
+      "label": "Language",
+      "description": "Choose your preferred language"
+    },
+    "currency": {
+      "label": "Default Currency",
+      "description": "Select your preferred currency for displaying amounts"
+    },
+    "timezone": {
+      "label": "Time Zone",
+      "description": "Select your time zone for accurate date and time display"
+    },
+    "appearance": {
+      "label": "Theme",
+      "description": "Choose your preferred appearance",
+      "options": {
+        "light": "Light",
+        "dark": "Dark",
+        "auto": "Auto (System)"
+      }
+    },
+    "dateFormat": {
+      "label": "Date Format",
+      "description": "Choose how dates are displayed",
+      "options": {
+        "MM/DD/YYYY": "MM/DD/YYYY",
+        "DD/MM/YYYY": "DD/MM/YYYY",
+        "YYYY-MM-DD": "YYYY-MM-DD"
+      }
+    },
+    "numberFormat": {
+      "label": "Number Format",
+      "description": "Choose how numbers are formatted",
+      "options": {
+        "1,234.56": "1,234.56 (US/UK)",
+        "1.234,56": "1.234,56 (EU)",
+        "1 234.56": "1 234.56 (International)"
+      }
+    },
+    "defaultView": {
+      "label": "Default View",
+      "description": "Choose which page opens first after login",
+      "options": {
+        "list": "Expense List",
+        "grid": "Grid View",
+        "chart": "Charts & Analytics"
+      }
+    },
+    "notifications": {
+      "title": "Notifications",
+      "email": {
+        "label": "Email Notifications",
+        "description": "Receive notifications via email"
+      },
+      "push": {
+        "label": "Push Notifications",
+        "description": "Receive browser push notifications"
+      },
+      "budgetAlerts": {
+        "label": "Budget Alerts",
+        "description": "Get notified when approaching budget limits"
+      },
+      "expenseReminders": {
+        "label": "Expense Reminders",
+        "description": "Receive reminders to log expenses"
+      }
+    },
+    "privacy": {
+      "title": "Privacy & Data",
+      "shareData": {
+        "label": "Share Data",
+        "description": "Allow sharing of anonymous usage data"
+      },
+      "allowAnalytics": {
+        "label": "Analytics",
+        "description": "Allow analytics tracking to improve the app"
+      }
+    },
+    "dataManagement": {
+      "export": {
+        "title": "Export Data",
+        "description": "Download your expense data as a CSV file for backup or analysis",
+        "button": "Export CSV"
+      },
+      "dangerZone": {
+        "title": "Danger Zone",
+        "description": "Permanently delete all your data. This action cannot be undone.",
+        "button": "Delete All Data",
+        "confirmMessage": "Are you sure you want to delete all your data? This action cannot be undone."
+      }
+    },
+    "demo": {
+      "title": "Live Settings Preview",
+      "description": "See how your settings affect the display of data in real-time. Change any setting above and watch the values update instantly.",
+      "currency": "Currency",
+      "date": "Date & Time",
+      "number": "Number Format",
+      "sampleAmount": "Sample Amount",
+      "sampleDate": "Sample Date",
+      "sampleNumber": "Sample Number",
+      "dateTime": "Date & Time",
+      "timezone": "Timezone",
+      "format": "Format",
+      "currentSettings": "Current Settings",
+      "language": "Language",
+      "theme": "Theme",
+      "dateFormat": "Date Format",
+      "defaultView": "Default View",
+      "note": "All changes are applied immediately and saved automatically. No page reload required!"
+    },
+    "reset": {
+      "button": "Reset to Defaults",
+      "confirmMessage": "Are you sure you want to reset all settings to their default values?",
+      "success": "Settings reset successfully"
+    },
+    "save": {
+      "button": "Save Changes",
+      "success": "Settings saved successfully",
+      "error": "Failed to save settings"
+    }
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "reset": "Reset",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  }
+}

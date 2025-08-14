@@ -1,0 +1,130 @@
+{
+  "settings": {
+    "title": "Paramètres de l'Application",
+    "subtitle": "Personnalisez votre expérience de suivi des dépenses",
+    "sections": {
+      "language": "Langue",
+      "currency": "Devise",
+      "timezone": "Fuseau Horaire",
+      "appearance": "Apparence",
+      "dateFormat": "Format de Date",
+      "numberFormat": "Format de Nombre",
+      "defaultView": "Vue par Défaut",
+      "notifications": "Notifications",
+      "privacy": "Confidentialité et Données",
+      "dataManagement": "Gestion des Données",
+      "about": "À Propos"
+    },
+    "language": {
+      "label": "Langue",
+      "description": "Choisissez votre langue préférée"
+    },
+    "currency": {
+      "label": "Devise par Défaut",
+      "description": "Sélectionnez votre devise préférée pour afficher les montants"
+    },
+    "timezone": {
+      "label": "Fuseau Horaire",
+      "description": "Sélectionnez votre fuseau horaire pour un affichage précis des dates et heures"
+    },
+    "appearance": {
+      "label": "Thème",
+      "description": "Choisissez votre apparence préférée",
+      "options": {
+        "light": "Clair",
+        "dark": "Sombre",
+        "auto": "Automatique (Système)"
+      }
+    },
+    "dateFormat": {
+      "label": "Format de Date",
+      "description": "Choisissez comment les dates sont affichées",
+      "options": {
+        "MM/DD/YYYY": "MM/JJ/AAAA",
+        "DD/MM/YYYY": "JJ/MM/AAAA",
+        "YYYY-MM-DD": "AAAA-MM-JJ"
+      }
+    },
+    "numberFormat": {
+      "label": "Format de Nombre",
+      "description": "Choisissez comment les nombres sont formatés",
+      "options": {
+        "1,234.56": "1 234,56 (FR)",
+        "1.234,56": "1.234,56 (EU)",
+        "1 234.56": "1 234.56 (International)"
+      }
+    },
+    "defaultView": {
+      "label": "Vue par Défaut",
+      "description": "Choisissez quelle page s'ouvre en premier après la connexion",
+      "options": {
+        "list": "Liste des Dépenses",
+        "grid": "Vue en Grille",
+        "chart": "Graphiques et Analyses"
+      }
+    },
+    "notifications": {
+      "title": "Notifications",
+      "email": {
+        "label": "Notifications par Email",
+        "description": "Recevoir des notifications par email"
+      },
+      "push": {
+        "label": "Notifications Push",
+        "description": "Recevoir des notifications push du navigateur"
+      },
+      "budgetAlerts": {
+        "label": "Alertes de Budget",
+        "description": "Être notifié lors de l'approche des limites de budget"
+      },
+      "expenseReminders": {
+        "label": "Rappels de Dépenses",
+        "description": "Recevoir des rappels pour enregistrer les dépenses"
+      }
+    },
+    "privacy": {
+      "title": "Confidentialité et Données",
+      "shareData": {
+        "label": "Partager les Données",
+        "description": "Autoriser le partage de données d'utilisation anonymes"
+      },
+      "allowAnalytics": {
+        "label": "Analytiques",
+        "description": "Autoriser le suivi analytique pour améliorer l'application"
+      }
+    },
+    "dataManagement": {
+      "export": {
+        "title": "Exporter les Données",
+        "description": "Télécharger vos données de dépenses au format CSV pour sauvegarde ou analyse",
+        "button": "Exporter CSV"
+      },
+      "dangerZone": {
+        "title": "Zone de Danger",
+        "description": "Supprimer définitivement toutes vos données. Cette action ne peut pas être annulée.",
+        "button": "Supprimer Toutes les Données",
+        "confirmMessage": "Êtes-vous sûr de vouloir supprimer toutes vos données ? Cette action ne peut pas être annulée."
+      }
+    },
+    "reset": {
+      "button": "Réinitialiser aux Valeurs par Défaut",
+      "confirmMessage": "Êtes-vous sûr de vouloir réinitialiser tous les paramètres à leurs valeurs par défaut ?",
+      "success": "Paramètres réinitialisés avec succès"
+    },
+    "save": {
+      "button": "Enregistrer les Modifications",
+      "success": "Paramètres enregistrés avec succès",
+      "error": "Échec de l'enregistrement des paramètres"
+    }
+  },
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "reset": "Réinitialiser",
+    "delete": "Supprimer",
+    "confirm": "Confirmer",
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès"
+  }
+}

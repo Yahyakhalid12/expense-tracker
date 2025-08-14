@@ -1,0 +1,130 @@
+{
+  "settings": {
+    "title": "Anwendungseinstellungen",
+    "subtitle": "Passen Sie Ihre Ausgabenverfolgungserfahrung an",
+    "sections": {
+      "language": "Sprache",
+      "currency": "Währung",
+      "timezone": "Zeitzone",
+      "appearance": "Erscheinungsbild",
+      "dateFormat": "Datumsformat",
+      "numberFormat": "Zahlenformat",
+      "defaultView": "Standardansicht",
+      "notifications": "Benachrichtigungen",
+      "privacy": "Datenschutz & Daten",
+      "dataManagement": "Datenverwaltung",
+      "about": "Über"
+    },
+    "language": {
+      "label": "Sprache",
+      "description": "Wählen Sie Ihre bevorzugte Sprache"
+    },
+    "currency": {
+      "label": "Standardwährung",
+      "description": "Wählen Sie Ihre bevorzugte Währung für die Anzeige von Beträgen"
+    },
+    "timezone": {
+      "label": "Zeitzone",
+      "description": "Wählen Sie Ihre Zeitzone für genaue Datums- und Zeitanzeige"
+    },
+    "appearance": {
+      "label": "Design",
+      "description": "Wählen Sie Ihr bevorzugtes Erscheinungsbild",
+      "options": {
+        "light": "Hell",
+        "dark": "Dunkel",
+        "auto": "Automatisch (System)"
+      }
+    },
+    "dateFormat": {
+      "label": "Datumsformat",
+      "description": "Wählen Sie, wie Daten angezeigt werden",
+      "options": {
+        "MM/DD/YYYY": "MM/TT/JJJJ",
+        "DD/MM/YYYY": "TT/MM/JJJJ",
+        "YYYY-MM-DD": "JJJJ-MM-TT"
+      }
+    },
+    "numberFormat": {
+      "label": "Zahlenformat",
+      "description": "Wählen Sie, wie Zahlen formatiert werden",
+      "options": {
+        "1,234.56": "1.234,56 (DE)",
+        "1.234,56": "1.234,56 (EU)",
+        "1 234.56": "1 234.56 (International)"
+      }
+    },
+    "defaultView": {
+      "label": "Standardansicht",
+      "description": "Wählen Sie, welche Seite nach der Anmeldung zuerst geöffnet wird",
+      "options": {
+        "list": "Ausgabenliste",
+        "grid": "Rasteransicht",
+        "chart": "Diagramme & Analysen"
+      }
+    },
+    "notifications": {
+      "title": "Benachrichtigungen",
+      "email": {
+        "label": "E-Mail-Benachrichtigungen",
+        "description": "Benachrichtigungen per E-Mail erhalten"
+      },
+      "push": {
+        "label": "Push-Benachrichtigungen",
+        "description": "Browser-Push-Benachrichtigungen erhalten"
+      },
+      "budgetAlerts": {
+        "label": "Budget-Warnungen",
+        "description": "Benachrichtigt werden, wenn Budget-Grenzen erreicht werden"
+      },
+      "expenseReminders": {
+        "label": "Ausgaben-Erinnerungen",
+        "description": "Erinnerungen zum Protokollieren von Ausgaben erhalten"
+      }
+    },
+    "privacy": {
+      "title": "Datenschutz & Daten",
+      "shareData": {
+        "label": "Daten teilen",
+        "description": "Anonyme Nutzungsdaten teilen erlauben"
+      },
+      "allowAnalytics": {
+        "label": "Analytik",
+        "description": "Analytik-Tracking zur Verbesserung der App erlauben"
+      }
+    },
+    "dataManagement": {
+      "export": {
+        "title": "Daten exportieren",
+        "description": "Laden Sie Ihre Ausgabendaten als CSV-Datei für Backup oder Analyse herunter",
+        "button": "CSV exportieren"
+      },
+      "dangerZone": {
+        "title": "Gefahrenbereich",
+        "description": "Alle Ihre Daten dauerhaft löschen. Diese Aktion kann nicht rückgängig gemacht werden.",
+        "button": "Alle Daten löschen",
+        "confirmMessage": "Sind Sie sicher, dass Sie alle Ihre Daten löschen möchten? Diese Aktion kann nicht rückgängig gemacht werden."
+      }
+    },
+    "reset": {
+      "button": "Auf Standardwerte zurücksetzen",
+      "confirmMessage": "Sind Sie sicher, dass Sie alle Einstellungen auf ihre Standardwerte zurücksetzen möchten?",
+      "success": "Einstellungen erfolgreich zurückgesetzt"
+    },
+    "save": {
+      "button": "Änderungen speichern",
+      "success": "Einstellungen erfolgreich gespeichert",
+      "error": "Fehler beim Speichern der Einstellungen"
+    }
+  },
+  "common": {
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "reset": "Zurücksetzen",
+    "delete": "Löschen",
+    "confirm": "Bestätigen",
+    "loading": "Laden...",
+    "error": "Fehler",
+    "success": "Erfolg"
+  }
+}

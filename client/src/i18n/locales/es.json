@@ -1,0 +1,130 @@
+{
+  "settings": {
+    "title": "Configuración de la Aplicación",
+    "subtitle": "Personaliza tu experiencia de seguimiento de gastos",
+    "sections": {
+      "language": "Idioma",
+      "currency": "Moneda",
+      "timezone": "Zona Horaria",
+      "appearance": "Apariencia",
+      "dateFormat": "Formato de Fecha",
+      "numberFormat": "Formato de Números",
+      "defaultView": "Vista Predeterminada",
+      "notifications": "Notificaciones",
+      "privacy": "Privacidad y Datos",
+      "dataManagement": "Gestión de Datos",
+      "about": "Acerca de"
+    },
+    "language": {
+      "label": "Idioma",
+      "description": "Elige tu idioma preferido"
+    },
+    "currency": {
+      "label": "Moneda Predeterminada",
+      "description": "Selecciona tu moneda preferida para mostrar cantidades"
+    },
+    "timezone": {
+      "label": "Zona Horaria",
+      "description": "Selecciona tu zona horaria para mostrar fechas y horas precisas"
+    },
+    "appearance": {
+      "label": "Tema",
+      "description": "Elige tu apariencia preferida",
+      "options": {
+        "light": "Claro",
+        "dark": "Oscuro",
+        "auto": "Automático (Sistema)"
+      }
+    },
+    "dateFormat": {
+      "label": "Formato de Fecha",
+      "description": "Elige cómo se muestran las fechas",
+      "options": {
+        "MM/DD/YYYY": "MM/DD/AAAA",
+        "DD/MM/YYYY": "DD/MM/AAAA",
+        "YYYY-MM-DD": "AAAA-MM-DD"
+      }
+    },
+    "numberFormat": {
+      "label": "Formato de Números",
+      "description": "Elige cómo se formatean los números",
+      "options": {
+        "1,234.56": "1.234,56 (ES)",
+        "1.234,56": "1.234,56 (EU)",
+        "1 234.56": "1 234.56 (Internacional)"
+      }
+    },
+    "defaultView": {
+      "label": "Vista Predeterminada",
+      "description": "Elige qué página se abre primero después del inicio de sesión",
+      "options": {
+        "list": "Lista de Gastos",
+        "grid": "Vista de Cuadrícula",
+        "chart": "Gráficos y Análisis"
+      }
+    },
+    "notifications": {
+      "title": "Notificaciones",
+      "email": {
+        "label": "Notificaciones por Email",
+        "description": "Recibe notificaciones por correo electrónico"
+      },
+      "push": {
+        "label": "Notificaciones Push",
+        "description": "Recibe notificaciones push del navegador"
+      },
+      "budgetAlerts": {
+        "label": "Alertas de Presupuesto",
+        "description": "Recibe notificaciones cuando te acerques a los límites del presupuesto"
+      },
+      "expenseReminders": {
+        "label": "Recordatorios de Gastos",
+        "description": "Recibe recordatorios para registrar gastos"
+      }
+    },
+    "privacy": {
+      "title": "Privacidad y Datos",
+      "shareData": {
+        "label": "Compartir Datos",
+        "description": "Permitir compartir datos de uso anónimos"
+      },
+      "allowAnalytics": {
+        "label": "Analíticas",
+        "description": "Permitir seguimiento analítico para mejorar la aplicación"
+      }
+    },
+    "dataManagement": {
+      "export": {
+        "title": "Exportar Datos",
+        "description": "Descarga tus datos de gastos como archivo CSV para respaldo o análisis",
+        "button": "Exportar CSV"
+      },
+      "dangerZone": {
+        "title": "Zona de Peligro",
+        "description": "Eliminar permanentemente todos tus datos. Esta acción no se puede deshacer.",
+        "button": "Eliminar Todos los Datos",
+        "confirmMessage": "¿Estás seguro de que quieres eliminar todos tus datos? Esta acción no se puede deshacer."
+      }
+    },
+    "reset": {
+      "button": "Restablecer a Valores Predeterminados",
+      "confirmMessage": "¿Estás seguro de que quieres restablecer todas las configuraciones a sus valores predeterminados?",
+      "success": "Configuraciones restablecidas exitosamente"
+    },
+    "save": {
+      "button": "Guardar Cambios",
+      "success": "Configuraciones guardadas exitosamente",
+      "error": "Error al guardar configuraciones"
+    }
+  },
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "reset": "Restablecer",
+    "delete": "Eliminar",
+    "confirm": "Confirmar",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito"
+  }
+}

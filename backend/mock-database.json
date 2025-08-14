@@ -1,0 +1,2139 @@
+{
+  "users": [
+    {
+      "_id": "admin_1754656904841",
+      "name": "Admin User",
+      "email": "admin@expensetracker.com",
+      "password": "$2b$12$nPzCirveHx9afVUGhm3oK.Ccf0x0d/X0pfyt0QRKlpB/keyBo1Awq",
+      "role": "admin",
+      "isActive": true,
+      "authProvider": "local",
+      "hasCompletedSetup": true,
+      "createdAt": "2025-08-08T12:41:45.559Z",
+      "updatedAt": "2025-08-08T12:41:45.576Z"
+    },
+    {
+      "_id": "user_1754656906148_y7f9pbcui",
+      "name": "John Doe",
+      "email": "john@example.com",
+      "password": "$2b$12$bGH479qRhn.ZtFQ/tzMPnuMIjGgaLVi1JLe20UlN8sf.7rTxXcAhO",
+      "role": "user",
+      "isActive": true,
+      "authProvider": "local",
+      "hasCompletedSetup": true,
+      "createdAt": "2025-08-08T12:41:46.148Z",
+      "updatedAt": "2025-08-08T12:41:46.148Z"
+    },
+    {
+      "_id": "user_1754656906710_nnzuyhqzy",
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "password": "$2b$12$VFAFdPEzi3PQxTEFZx.1b.n4Bk83XpZwEmnd68P1XNMfFuIX1tGRO",
+      "role": "user",
+      "isActive": true,
+      "authProvider": "local",
+      "hasCompletedSetup": true,
+      "createdAt": "2025-08-08T12:41:46.710Z",
+      "updatedAt": "2025-08-08T12:41:46.710Z"
+    },
+    {
+      "_id": "user_1754656908334_dr7qwz2ro",
+      "name": "Bob Wilson",
+      "email": "bob@example.com",
+      "password": "$2b$12$vP42TTDcjKRKifCED6/JY.vrxzm2/wBHnyvGkU7z402LQtrRHCiGW",
+      "role": "user",
+      "isActive": false,
+      "authProvider": "local",
+      "hasCompletedSetup": true,
+      "createdAt": "2025-08-08T12:41:48.334Z",
+      "updatedAt": "2025-08-08T12:41:48.334Z"
+    },
+    {
+      "_id": "user_1754656909298_th4jhw3ah",
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "password": "$2b$12$QJWSTtK7ncYUpLtNHPCY/.n9H2wd.yjWs4HVK.BV2ZdH4xMB.dtSe",
+      "role": "user",
+      "isActive": true,
+      "authProvider": "local",
+      "hasCompletedSetup": true,
+      "createdAt": "2025-08-08T12:41:49.299Z",
+      "updatedAt": "2025-08-08T12:41:49.299Z"
+    },
+    {
+      "_id": "user_1754656910136_18do0jnqy",
+      "name": "Charlie Brown",
+      "email": "charlie@example.com",
+      "password": "$2b$12$Q3ayuvMdCWSOqXEMt7aCTeoFieZymGhk/aHl3PibBAuC.8.5nR286",
+      "role": "user",
+      "isActive": true,
+      "authProvider": "local",
+      "hasCompletedSetup": true,
+      "createdAt": "2025-08-08T12:41:50.136Z",
+      "updatedAt": "2025-08-08T12:41:50.136Z"
+    },
+    {
+      "_id": "user_1754656910817_c6ya53akn",
+      "name": "Diana Prince",
+      "email": "diana@example.com",
+      "password": "$2b$12$qv0RMcyB6wIR96LprEbkQO2H47X3asMsc6MpVfWDckZNmeyfMvP4K",
+      "role": "user",
+      "isActive": true,
+      "authProvider": "local",
+      "hasCompletedSetup": true,
+      "createdAt": "2025-08-08T12:41:50.817Z",
+      "updatedAt": "2025-08-08T12:41:50.817Z"
+    },
+    {
+      "_id": "user_1754656911654_5ko60son9",
+      "name": "Eve Adams",
+      "email": "eve@example.com",
+      "password": "$2b$12$fOIYhamoLoSvwka823eBmeQfYsQzU3cOxNsq6OxXUKA5v6QYJnq0K",
+      "role": "user",
+      "isActive": false,
+      "authProvider": "local",
+      "hasCompletedSetup": true,
+      "createdAt": "2025-08-08T12:41:51.654Z",
+      "updatedAt": "2025-08-08T12:41:51.654Z"
+    }
+  ],
+  "expenses": [
+    {
+      "_id": "exp_1754656911663_z7tt0p0x7",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Shopping",
+      "description": "Restaurant dinner",
+      "amount": 69,
+      "date": "2025-08-07T07:27:03.854Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_y1rats64y",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Transportation",
+      "description": "Movie tickets",
+      "amount": 64,
+      "date": "2025-07-31T15:39:00.504Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_h7wcm6tn7",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Food & Dining",
+      "description": "Restaurant dinner",
+      "amount": 70,
+      "date": "2025-07-28T12:27:31.599Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_enjgg8w9j",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Transportation",
+      "description": "Public transport",
+      "amount": 109,
+      "date": "2025-07-27T08:42:40.122Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_f4nf50o4n",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Shopping",
+      "description": "Online shopping",
+      "amount": 15,
+      "date": "2025-08-05T03:20:08.754Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_altoc4n3n",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Food & Dining",
+      "description": "Grocery shopping",
+      "amount": 80,
+      "date": "2025-07-25T22:53:46.689Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_g96at3y9d",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Bills & Utilities",
+      "description": "Gym membership",
+      "amount": 150,
+      "date": "2025-07-12T04:18:14.794Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_aox1cr0dl",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Bills & Utilities",
+      "description": "Restaurant dinner",
+      "amount": 111,
+      "date": "2025-07-23T06:45:47.371Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_5nopxsepl",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Food & Dining",
+      "description": "Electricity bill",
+      "amount": 80,
+      "date": "2025-07-14T09:03:50.900Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_29l5btacl",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Bills & Utilities",
+      "description": "Gas station",
+      "amount": 84,
+      "date": "2025-07-16T03:28:42.495Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_jiequyymg",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Shopping",
+      "description": "Gas station",
+      "amount": 56,
+      "date": "2025-07-17T15:55:13.861Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_v7q167atj",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Entertainment",
+      "description": "Movie tickets",
+      "amount": 25,
+      "date": "2025-07-15T13:17:08.015Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_2jwgk3nl6",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Transportation",
+      "description": "Restaurant dinner",
+      "amount": 63,
+      "date": "2025-07-16T17:09:40.258Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_c8i0ixk1a",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Transportation",
+      "description": "Phone bill",
+      "amount": 201,
+      "date": "2025-07-14T10:38:00.638Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_djzqtw3lj",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Entertainment",
+      "description": "Restaurant dinner",
+      "amount": 149,
+      "date": "2025-08-08T03:14:24.264Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_ghnv769r9",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Food & Dining",
+      "description": "Grocery shopping",
+      "amount": 73,
+      "date": "2025-07-18T09:51:35.458Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_vqv09knll",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Food & Dining",
+      "description": "Phone bill",
+      "amount": 209,
+      "date": "2025-07-15T18:44:19.573Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_zo2h970gl",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Food & Dining",
+      "description": "Movie tickets",
+      "amount": 144,
+      "date": "2025-08-02T19:59:20.936Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_p9ur47xfb",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Shopping",
+      "description": "Gym membership",
+      "amount": 117,
+      "date": "2025-07-16T07:06:42.751Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_gijaosizx",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Food & Dining",
+      "description": "Electricity bill",
+      "amount": 58,
+      "date": "2025-08-06T03:45:27.350Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_qk787kxlv",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Bills & Utilities",
+      "description": "Coffee shop",
+      "amount": 140,
+      "date": "2025-07-18T10:53:33.293Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_w76psl0ra",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Food & Dining",
+      "description": "Gas station",
+      "amount": 38,
+      "date": "2025-08-03T13:28:55.039Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_66rz5p4h6",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Food & Dining",
+      "description": "Restaurant dinner",
+      "amount": 200,
+      "date": "2025-08-01T10:09:48.263Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_1u5m9kgwg",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Food & Dining",
+      "description": "Phone bill",
+      "amount": 17,
+      "date": "2025-07-24T15:09:03.960Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911664_l2lo3p6py",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Transportation",
+      "description": "Netflix subscription",
+      "amount": 98,
+      "date": "2025-07-19T16:58:52.881Z",
+      "createdAt": "2025-08-08T12:41:51.664Z",
+      "updatedAt": "2025-08-08T12:41:51.664Z"
+    },
+    {
+      "_id": "exp_1754656911665_dc1gabb8i",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Transportation",
+      "description": "Phone bill",
+      "amount": 37,
+      "date": "2025-07-17T12:17:38.318Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_765na6c2y",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Entertainment",
+      "description": "Online shopping",
+      "amount": 167,
+      "date": "2025-07-19T12:55:31.287Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_qwqszk0c9",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Transportation",
+      "description": "Restaurant dinner",
+      "amount": 73,
+      "date": "2025-07-13T11:57:05.525Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_ycpb0a15h",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Entertainment",
+      "description": "Gas station",
+      "amount": 118,
+      "date": "2025-07-15T10:43:26.498Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_z37qy2sdq",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Food & Dining",
+      "description": "Restaurant dinner",
+      "amount": 198,
+      "date": "2025-07-19T15:52:46.043Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_cvvown1yp",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Shopping",
+      "description": "Phone bill",
+      "amount": 205,
+      "date": "2025-08-04T08:06:51.310Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_vuooet8xl",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Shopping",
+      "description": "Gym membership",
+      "amount": 65,
+      "date": "2025-07-26T14:04:22.610Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_avspq6wwr",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Entertainment",
+      "description": "Amazon purchase",
+      "amount": 113,
+      "date": "2025-07-12T15:46:01.766Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_hezjyky3e",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Food & Dining",
+      "description": "Movie tickets",
+      "amount": 22,
+      "date": "2025-07-25T15:34:33.532Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_voieolqct",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Entertainment",
+      "description": "Netflix subscription",
+      "amount": 206,
+      "date": "2025-07-12T14:06:51.679Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_6x6rbrezw",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Food & Dining",
+      "description": "Gas station",
+      "amount": 63,
+      "date": "2025-07-29T06:05:58.078Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_75etvzvvx",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Transportation",
+      "description": "Phone bill",
+      "amount": 144,
+      "date": "2025-07-25T01:50:20.951Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_tcjpdm1a5",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Transportation",
+      "description": "Amazon purchase",
+      "amount": 198,
+      "date": "2025-07-31T20:52:07.513Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_i9f8r0rqf",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Food & Dining",
+      "description": "Grocery shopping",
+      "amount": 99,
+      "date": "2025-07-26T12:10:30.678Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_nv0l5ntgk",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Transportation",
+      "description": "Public transport",
+      "amount": 123,
+      "date": "2025-07-14T05:40:34.965Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_4zhkulpbx",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Transportation",
+      "description": "Phone bill",
+      "amount": 167,
+      "date": "2025-07-23T18:04:15.438Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_bd3t5xzoc",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Food & Dining",
+      "description": "Online shopping",
+      "amount": 189,
+      "date": "2025-07-20T01:49:32.613Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_iufk6xjj0",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Entertainment",
+      "description": "Restaurant dinner",
+      "amount": 64,
+      "date": "2025-07-23T23:28:43.951Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_h9snzamo3",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Bills & Utilities",
+      "description": "Gym membership",
+      "amount": 196,
+      "date": "2025-08-05T04:29:30.692Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_3yvs9sr4p",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Food & Dining",
+      "description": "Phone bill",
+      "amount": 115,
+      "date": "2025-07-25T22:40:13.224Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_1qltofu3o",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Bills & Utilities",
+      "description": "Amazon purchase",
+      "amount": 14,
+      "date": "2025-07-11T12:51:08.851Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_v6yrlfq9w",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Shopping",
+      "description": "Electricity bill",
+      "amount": 53,
+      "date": "2025-08-02T22:39:46.716Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_qihen6ca9",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Transportation",
+      "description": "Gas station",
+      "amount": 130,
+      "date": "2025-07-16T17:09:27.346Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_4zylfvu7e",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Food & Dining",
+      "description": "Coffee shop",
+      "amount": 172,
+      "date": "2025-07-20T22:40:22.528Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_bwfvzrzud",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Transportation",
+      "description": "Amazon purchase",
+      "amount": 26,
+      "date": "2025-07-13T13:53:15.973Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_j0kjfmz9o",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Entertainment",
+      "description": "Netflix subscription",
+      "amount": 142,
+      "date": "2025-07-13T11:30:52.032Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_7x6u9csuf",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Shopping",
+      "description": "Electricity bill",
+      "amount": 156,
+      "date": "2025-07-30T16:28:22.113Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_fz3bsn4wy",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Entertainment",
+      "description": "Netflix subscription",
+      "amount": 88,
+      "date": "2025-07-24T04:03:48.706Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_hv9ahfaxl",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Transportation",
+      "description": "Coffee shop",
+      "amount": 163,
+      "date": "2025-07-26T19:59:26.812Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_jf13n81oo",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Bills & Utilities",
+      "description": "Phone bill",
+      "amount": 62,
+      "date": "2025-07-31T00:25:49.770Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754656911665_twsxtr69s",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Bills & Utilities",
+      "description": "Restaurant dinner",
+      "amount": 158,
+      "date": "2025-07-24T09:55:40.515Z",
+      "createdAt": "2025-08-08T12:41:51.665Z",
+      "updatedAt": "2025-08-08T12:41:51.665Z"
+    },
+    {
+      "_id": "exp_1754660729950_jrkwagsh8",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Shopping",
+      "description": "Electricity bill",
+      "amount": 51,
+      "date": "2025-07-21T22:56:57.081Z",
+      "createdAt": "2025-08-08T13:45:29.950Z",
+      "updatedAt": "2025-08-08T13:45:29.950Z"
+    },
+    {
+      "_id": "exp_1754660729950_gtys7sv4o",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Shopping",
+      "description": "Gas station",
+      "amount": 34,
+      "date": "2025-07-28T09:11:01.649Z",
+      "createdAt": "2025-08-08T13:45:29.950Z",
+      "updatedAt": "2025-08-08T13:45:29.950Z"
+    },
+    {
+      "_id": "exp_1754660729950_2zkie5qqm",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Transportation",
+      "description": "Phone bill",
+      "amount": 62,
+      "date": "2025-07-20T21:08:06.743Z",
+      "createdAt": "2025-08-08T13:45:29.950Z",
+      "updatedAt": "2025-08-08T13:45:29.950Z"
+    },
+    {
+      "_id": "exp_1754660729950_glnd6fsj4",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Bills & Utilities",
+      "description": "Restaurant dinner",
+      "amount": 184,
+      "date": "2025-07-10T04:17:29.528Z",
+      "createdAt": "2025-08-08T13:45:29.950Z",
+      "updatedAt": "2025-08-08T13:45:29.950Z"
+    },
+    {
+      "_id": "exp_1754660729950_tnvlfpbln",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Bills & Utilities",
+      "description": "Phone bill",
+      "amount": 37,
+      "date": "2025-07-24T05:13:23.682Z",
+      "createdAt": "2025-08-08T13:45:29.950Z",
+      "updatedAt": "2025-08-08T13:45:29.950Z"
+    },
+    {
+      "_id": "exp_1754660729950_zfnpsb915",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Shopping",
+      "description": "Electricity bill",
+      "amount": 29,
+      "date": "2025-08-07T23:57:52.856Z",
+      "createdAt": "2025-08-08T13:45:29.950Z",
+      "updatedAt": "2025-08-08T13:45:29.950Z"
+    },
+    {
+      "_id": "exp_1754660729950_37mvas13t",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Bills & Utilities",
+      "description": "Amazon purchase",
+      "amount": 137,
+      "date": "2025-07-14T06:53:31.486Z",
+      "createdAt": "2025-08-08T13:45:29.950Z",
+      "updatedAt": "2025-08-08T13:45:29.950Z"
+    },
+    {
+      "_id": "exp_1754660729950_uth7f190v",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Shopping",
+      "description": "Netflix subscription",
+      "amount": 77,
+      "date": "2025-07-17T10:19:56.353Z",
+      "createdAt": "2025-08-08T13:45:29.950Z",
+      "updatedAt": "2025-08-08T13:45:29.950Z"
+    },
+    {
+      "_id": "exp_1754660729950_4om5xntzv",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Entertainment",
+      "description": "Public transport",
+      "amount": 170,
+      "date": "2025-07-17T00:23:44.302Z",
+      "createdAt": "2025-08-08T13:45:29.950Z",
+      "updatedAt": "2025-08-08T13:45:29.950Z"
+    },
+    {
+      "_id": "exp_1754660729950_10vhzg1jm",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Entertainment",
+      "description": "Grocery shopping",
+      "amount": 88,
+      "date": "2025-07-30T04:21:11.091Z",
+      "createdAt": "2025-08-08T13:45:29.950Z",
+      "updatedAt": "2025-08-08T13:45:29.950Z"
+    },
+    {
+      "_id": "exp_1754660729950_zg47o13ni",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Transportation",
+      "description": "Restaurant dinner",
+      "amount": 26,
+      "date": "2025-07-25T21:09:31.403Z",
+      "createdAt": "2025-08-08T13:45:29.950Z",
+      "updatedAt": "2025-08-08T13:45:29.950Z"
+    },
+    {
+      "_id": "exp_1754660729950_te6som6hq",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Transportation",
+      "description": "Grocery shopping",
+      "amount": 157,
+      "date": "2025-08-06T23:56:07.792Z",
+      "createdAt": "2025-08-08T13:45:29.950Z",
+      "updatedAt": "2025-08-08T13:45:29.950Z"
+    },
+    {
+      "_id": "exp_1754660729950_48a5uhs9c",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Shopping",
+      "description": "Public transport",
+      "amount": 110,
+      "date": "2025-07-16T14:27:57.181Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_7wsltxtnc",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Food & Dining",
+      "description": "Electricity bill",
+      "amount": 190,
+      "date": "2025-07-27T19:44:00.016Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_blnqs30wv",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Transportation",
+      "description": "Netflix subscription",
+      "amount": 205,
+      "date": "2025-08-01T21:17:39.076Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_9hidpj8ma",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Shopping",
+      "description": "Movie tickets",
+      "amount": 207,
+      "date": "2025-08-06T21:09:37.953Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_ow12v9u54",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Bills & Utilities",
+      "description": "Public transport",
+      "amount": 121,
+      "date": "2025-07-17T19:52:10.452Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_nev472kiz",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Bills & Utilities",
+      "description": "Grocery shopping",
+      "amount": 91,
+      "date": "2025-07-21T23:18:03.692Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_u2c8p6aaw",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Bills & Utilities",
+      "description": "Online shopping",
+      "amount": 115,
+      "date": "2025-08-06T05:33:42.264Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_g60xh14mw",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Shopping",
+      "description": "Gas station",
+      "amount": 190,
+      "date": "2025-07-16T14:51:03.545Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_b06pwkb99",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Bills & Utilities",
+      "description": "Electricity bill",
+      "amount": 184,
+      "date": "2025-07-18T15:59:18.169Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_8x2xgygcx",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Shopping",
+      "description": "Coffee shop",
+      "amount": 19,
+      "date": "2025-07-28T18:32:49.445Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_zlymdku7z",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Transportation",
+      "description": "Public transport",
+      "amount": 55,
+      "date": "2025-07-20T21:21:51.518Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_qp8otctdl",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Food & Dining",
+      "description": "Coffee shop",
+      "amount": 125,
+      "date": "2025-08-02T03:23:07.071Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_i0smayhb3",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Shopping",
+      "description": "Gym membership",
+      "amount": 164,
+      "date": "2025-07-19T09:06:25.563Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_tysnlc8lk",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Transportation",
+      "description": "Public transport",
+      "amount": 23,
+      "date": "2025-07-28T00:29:36.344Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_qfyqebyhx",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Entertainment",
+      "description": "Gas station",
+      "amount": 197,
+      "date": "2025-07-26T20:26:33.666Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_4ir33e6no",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Entertainment",
+      "description": "Online shopping",
+      "amount": 157,
+      "date": "2025-07-14T14:06:58.163Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_in4bwyods",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Bills & Utilities",
+      "description": "Grocery shopping",
+      "amount": 26,
+      "date": "2025-08-04T05:08:34.538Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_5afjzv61o",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Food & Dining",
+      "description": "Electricity bill",
+      "amount": 108,
+      "date": "2025-07-25T23:36:57.386Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_6vwrchlo7",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Transportation",
+      "description": "Public transport",
+      "amount": 79,
+      "date": "2025-07-27T16:54:38.957Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_lbup2yyrb",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Food & Dining",
+      "description": "Netflix subscription",
+      "amount": 35,
+      "date": "2025-07-16T19:25:08.974Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_she3jwyg4",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Food & Dining",
+      "description": "Coffee shop",
+      "amount": 175,
+      "date": "2025-07-20T06:25:22.723Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_5gla2y8wd",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Food & Dining",
+      "description": "Grocery shopping",
+      "amount": 148,
+      "date": "2025-07-12T15:07:20.551Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_i4slqsh1p",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Shopping",
+      "description": "Phone bill",
+      "amount": 140,
+      "date": "2025-07-21T17:19:56.693Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_2xju5qmt2",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Transportation",
+      "description": "Amazon purchase",
+      "amount": 136,
+      "date": "2025-08-04T13:33:56.636Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_azoeyszqp",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Food & Dining",
+      "description": "Public transport",
+      "amount": 13,
+      "date": "2025-07-12T18:27:59.966Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_sf8oqof09",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Food & Dining",
+      "description": "Gym membership",
+      "amount": 197,
+      "date": "2025-08-02T17:26:28.288Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_k43k9edtw",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Bills & Utilities",
+      "description": "Phone bill",
+      "amount": 40,
+      "date": "2025-08-03T20:40:31.539Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_0dwikxs9k",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Food & Dining",
+      "description": "Amazon purchase",
+      "amount": 146,
+      "date": "2025-08-04T08:33:42.212Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_rkxkav1fb",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Food & Dining",
+      "description": "Amazon purchase",
+      "amount": 128,
+      "date": "2025-07-26T08:47:15.102Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_bbc1on8ts",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Entertainment",
+      "description": "Amazon purchase",
+      "amount": 178,
+      "date": "2025-07-31T17:02:13.494Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_mthwuuxly",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Entertainment",
+      "description": "Movie tickets",
+      "amount": 184,
+      "date": "2025-07-19T00:32:37.201Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_ftkf4zt7v",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Shopping",
+      "description": "Phone bill",
+      "amount": 30,
+      "date": "2025-07-21T19:12:02.237Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_d1f5svxv9",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Transportation",
+      "description": "Gas station",
+      "amount": 96,
+      "date": "2025-07-23T06:58:04.934Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_fkfvrmdok",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Food & Dining",
+      "description": "Movie tickets",
+      "amount": 134,
+      "date": "2025-07-10T09:13:42.700Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_5a0bb2fui",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Shopping",
+      "description": "Coffee shop",
+      "amount": 78,
+      "date": "2025-07-27T12:42:43.450Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_pu4rqbal4",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Bills & Utilities",
+      "description": "Electricity bill",
+      "amount": 107,
+      "date": "2025-07-19T22:47:35.168Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_9cp0ylp35",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Shopping",
+      "description": "Coffee shop",
+      "amount": 190,
+      "date": "2025-07-31T16:28:00.918Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_mh3ejuey7",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Transportation",
+      "description": "Netflix subscription",
+      "amount": 14,
+      "date": "2025-07-23T06:40:52.768Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_o0jwc7lyf",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Food & Dining",
+      "description": "Coffee shop",
+      "amount": 208,
+      "date": "2025-07-31T08:28:07.750Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660729951_qjoyl49mn",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Bills & Utilities",
+      "description": "Amazon purchase",
+      "amount": 105,
+      "date": "2025-07-21T10:27:33.535Z",
+      "createdAt": "2025-08-08T13:45:29.951Z",
+      "updatedAt": "2025-08-08T13:45:29.951Z"
+    },
+    {
+      "_id": "exp_1754660844163_gowq1libb",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Transportation",
+      "description": "Phone bill",
+      "amount": 123,
+      "date": "2025-08-06T14:31:49.711Z",
+      "createdAt": "2025-08-08T13:47:24.163Z",
+      "updatedAt": "2025-08-08T13:47:24.163Z"
+    },
+    {
+      "_id": "exp_1754660844163_lscxxm1fl",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Bills & Utilities",
+      "description": "Movie tickets",
+      "amount": 151,
+      "date": "2025-08-03T00:36:26.869Z",
+      "createdAt": "2025-08-08T13:47:24.163Z",
+      "updatedAt": "2025-08-08T13:47:24.163Z"
+    },
+    {
+      "_id": "exp_1754660844163_gqry7x6wk",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Bills & Utilities",
+      "description": "Public transport",
+      "amount": 65,
+      "date": "2025-07-24T09:38:14.477Z",
+      "createdAt": "2025-08-08T13:47:24.163Z",
+      "updatedAt": "2025-08-08T13:47:24.163Z"
+    },
+    {
+      "_id": "exp_1754660844163_kkfb9vsuo",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Entertainment",
+      "description": "Coffee shop",
+      "amount": 180,
+      "date": "2025-07-16T09:08:52.528Z",
+      "createdAt": "2025-08-08T13:47:24.163Z",
+      "updatedAt": "2025-08-08T13:47:24.163Z"
+    },
+    {
+      "_id": "exp_1754660844163_tpv7pxkgu",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Food & Dining",
+      "description": "Phone bill",
+      "amount": 18,
+      "date": "2025-07-24T21:24:46.489Z",
+      "createdAt": "2025-08-08T13:47:24.163Z",
+      "updatedAt": "2025-08-08T13:47:24.163Z"
+    },
+    {
+      "_id": "exp_1754660844163_s57wz1uek",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Shopping",
+      "description": "Restaurant dinner",
+      "amount": 23,
+      "date": "2025-07-22T22:35:51.995Z",
+      "createdAt": "2025-08-08T13:47:24.163Z",
+      "updatedAt": "2025-08-08T13:47:24.163Z"
+    },
+    {
+      "_id": "exp_1754660844163_6okc9hiwm",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Bills & Utilities",
+      "description": "Gym membership",
+      "amount": 168,
+      "date": "2025-07-10T12:42:27.053Z",
+      "createdAt": "2025-08-08T13:47:24.163Z",
+      "updatedAt": "2025-08-08T13:47:24.163Z"
+    },
+    {
+      "_id": "exp_1754660844163_7e5znrf8i",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Food & Dining",
+      "description": "Electricity bill",
+      "amount": 156,
+      "date": "2025-08-02T12:24:26.679Z",
+      "createdAt": "2025-08-08T13:47:24.163Z",
+      "updatedAt": "2025-08-08T13:47:24.163Z"
+    },
+    {
+      "_id": "exp_1754660844163_yfw0fvl5e",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Transportation",
+      "description": "Public transport",
+      "amount": 13,
+      "date": "2025-07-15T10:51:34.263Z",
+      "createdAt": "2025-08-08T13:47:24.163Z",
+      "updatedAt": "2025-08-08T13:47:24.163Z"
+    },
+    {
+      "_id": "exp_1754660844163_6r463ni5o",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Transportation",
+      "description": "Netflix subscription",
+      "amount": 68,
+      "date": "2025-07-23T21:38:07.706Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_gpixummae",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Entertainment",
+      "description": "Public transport",
+      "amount": 49,
+      "date": "2025-07-27T18:58:28.259Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_wrjes3utm",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Shopping",
+      "description": "Movie tickets",
+      "amount": 163,
+      "date": "2025-07-23T17:08:38.254Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_4lqe3qf0n",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Entertainment",
+      "description": "Gym membership",
+      "amount": 199,
+      "date": "2025-07-19T10:14:53.343Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_5ob40hbso",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Food & Dining",
+      "description": "Grocery shopping",
+      "amount": 199,
+      "date": "2025-07-29T18:33:29.882Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_99lq4ofge",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Bills & Utilities",
+      "description": "Amazon purchase",
+      "amount": 185,
+      "date": "2025-08-08T06:50:10.194Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_novyn7qpg",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Bills & Utilities",
+      "description": "Gas station",
+      "amount": 100,
+      "date": "2025-07-25T06:48:36.725Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_m0otpg8yj",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Transportation",
+      "description": "Gym membership",
+      "amount": 107,
+      "date": "2025-07-15T23:41:07.885Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_74cpmcllr",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Bills & Utilities",
+      "description": "Gym membership",
+      "amount": 64,
+      "date": "2025-07-13T19:42:14.785Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_636yp0m8n",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Food & Dining",
+      "description": "Grocery shopping",
+      "amount": 80,
+      "date": "2025-07-16T15:46:18.198Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_0rixp0ijh",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Transportation",
+      "description": "Netflix subscription",
+      "amount": 134,
+      "date": "2025-07-28T11:51:02.027Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_845j0zqdy",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Food & Dining",
+      "description": "Movie tickets",
+      "amount": 195,
+      "date": "2025-08-07T08:26:40.005Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_yi6yvyyeg",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Shopping",
+      "description": "Public transport",
+      "amount": 209,
+      "date": "2025-07-11T22:32:30.631Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_119ls84ki",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Transportation",
+      "description": "Phone bill",
+      "amount": 21,
+      "date": "2025-07-20T01:07:43.409Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_zgu815x46",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Bills & Utilities",
+      "description": "Gas station",
+      "amount": 191,
+      "date": "2025-07-28T04:56:20.201Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_xqxswy25w",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Shopping",
+      "description": "Public transport",
+      "amount": 64,
+      "date": "2025-08-04T13:17:56.659Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_d30mm7cvp",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Entertainment",
+      "description": "Coffee shop",
+      "amount": 87,
+      "date": "2025-07-23T23:59:21.758Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_t3fo76o6f",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Food & Dining",
+      "description": "Grocery shopping",
+      "amount": 86,
+      "date": "2025-07-30T04:26:22.678Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_ekil5dlnx",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Entertainment",
+      "description": "Grocery shopping",
+      "amount": 79,
+      "date": "2025-08-07T07:32:20.338Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_odgxp0uqt",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Shopping",
+      "description": "Phone bill",
+      "amount": 100,
+      "date": "2025-07-23T00:44:40.893Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_1ns90rlg3",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Entertainment",
+      "description": "Restaurant dinner",
+      "amount": 89,
+      "date": "2025-08-03T21:56:39.159Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_wonlspa8a",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Entertainment",
+      "description": "Netflix subscription",
+      "amount": 31,
+      "date": "2025-07-21T20:41:40.002Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_8u0hufpba",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Shopping",
+      "description": "Movie tickets",
+      "amount": 204,
+      "date": "2025-07-15T01:57:08.683Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_51r2kn4v3",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Transportation",
+      "description": "Gas station",
+      "amount": 113,
+      "date": "2025-07-17T08:34:43.234Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_b70nexbjt",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Bills & Utilities",
+      "description": "Netflix subscription",
+      "amount": 17,
+      "date": "2025-07-25T17:48:51.117Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_300rw5s15",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Shopping",
+      "description": "Amazon purchase",
+      "amount": 55,
+      "date": "2025-07-14T09:06:13.464Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_sgt2ye8zf",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Shopping",
+      "description": "Online shopping",
+      "amount": 72,
+      "date": "2025-08-07T12:51:23.794Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_md0l4cvgk",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Shopping",
+      "description": "Netflix subscription",
+      "amount": 72,
+      "date": "2025-07-23T11:20:26.934Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_z0o9c9no4",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Shopping",
+      "description": "Phone bill",
+      "amount": 128,
+      "date": "2025-07-15T14:05:26.767Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_1l3m4k86k",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Transportation",
+      "description": "Online shopping",
+      "amount": 35,
+      "date": "2025-08-03T02:18:28.988Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_bpn7cfws7",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Entertainment",
+      "description": "Phone bill",
+      "amount": 165,
+      "date": "2025-07-15T21:26:36.010Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_gbtoaf269",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Entertainment",
+      "description": "Movie tickets",
+      "amount": 103,
+      "date": "2025-07-18T17:17:06.449Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_xyanmu1fs",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Bills & Utilities",
+      "description": "Electricity bill",
+      "amount": 76,
+      "date": "2025-07-18T01:19:42.569Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_bvkvoz2uj",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Shopping",
+      "description": "Amazon purchase",
+      "amount": 170,
+      "date": "2025-08-04T21:05:36.296Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_5tgad2o8n",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Food & Dining",
+      "description": "Grocery shopping",
+      "amount": 54,
+      "date": "2025-07-30T06:21:23.406Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_jwn8194ux",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Transportation",
+      "description": "Restaurant dinner",
+      "amount": 158,
+      "date": "2025-08-06T02:46:27.619Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_mec3s2w7d",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Shopping",
+      "description": "Movie tickets",
+      "amount": 18,
+      "date": "2025-08-03T12:20:05.164Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_xkywa5yb0",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Entertainment",
+      "description": "Electricity bill",
+      "amount": 208,
+      "date": "2025-08-06T23:16:26.985Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_cm06bk2lp",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Entertainment",
+      "description": "Grocery shopping",
+      "amount": 41,
+      "date": "2025-08-07T01:37:46.370Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_p1uvfj6lg",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Shopping",
+      "description": "Gym membership",
+      "amount": 110,
+      "date": "2025-07-21T22:48:10.927Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_7t2os070g",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Entertainment",
+      "description": "Restaurant dinner",
+      "amount": 195,
+      "date": "2025-07-30T17:54:30.605Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754660844164_uh8hxba05",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Transportation",
+      "description": "Netflix subscription",
+      "amount": 60,
+      "date": "2025-08-04T12:10:07.914Z",
+      "createdAt": "2025-08-08T13:47:24.164Z",
+      "updatedAt": "2025-08-08T13:47:24.164Z"
+    },
+    {
+      "_id": "exp_1754910437520_8s4m7fbay",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Shopping",
+      "description": "Gas station",
+      "amount": 151,
+      "date": "2025-08-01T13:13:17.040Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_nha7k1n08",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Entertainment",
+      "description": "Electricity bill",
+      "amount": 52,
+      "date": "2025-07-12T14:28:26.339Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_axftd161y",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Transportation",
+      "description": "Electricity bill",
+      "amount": 97,
+      "date": "2025-07-23T19:51:40.917Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_iiboo984m",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Shopping",
+      "description": "Amazon purchase",
+      "amount": 43,
+      "date": "2025-07-28T19:55:22.808Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_uguxfp2rp",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Food & Dining",
+      "description": "Coffee shop",
+      "amount": 190,
+      "date": "2025-07-12T17:11:43.932Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_wx4x561r1",
+      "user": "user_1754656906148_y7f9pbcui",
+      "category": "Food & Dining",
+      "description": "Public transport",
+      "amount": 139,
+      "date": "2025-08-02T22:47:26.109Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_yzuaak7tw",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Food & Dining",
+      "description": "Grocery shopping",
+      "amount": 61,
+      "date": "2025-08-09T10:44:29.498Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_nd2wz45na",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Transportation",
+      "description": "Grocery shopping",
+      "amount": 10,
+      "date": "2025-07-21T07:46:41.903Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_9ybe47mt2",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Shopping",
+      "description": "Phone bill",
+      "amount": 11,
+      "date": "2025-08-04T14:15:45.916Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_w2kplon7q",
+      "user": "user_1754656906710_nnzuyhqzy",
+      "category": "Bills & Utilities",
+      "description": "Electricity bill",
+      "amount": 43,
+      "date": "2025-07-17T11:09:28.315Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_ryjlpoad9",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Transportation",
+      "description": "Gas station",
+      "amount": 204,
+      "date": "2025-07-18T16:26:20.177Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_zzaj1c3lj",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Food & Dining",
+      "description": "Coffee shop",
+      "amount": 54,
+      "date": "2025-08-09T06:43:15.607Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_z4ffys5fo",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Bills & Utilities",
+      "description": "Gym membership",
+      "amount": 123,
+      "date": "2025-08-03T16:19:04.692Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_9j6vadank",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Bills & Utilities",
+      "description": "Online shopping",
+      "amount": 16,
+      "date": "2025-07-26T05:17:09.451Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_c61tlwgz9",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Transportation",
+      "description": "Coffee shop",
+      "amount": 120,
+      "date": "2025-08-06T16:45:43.596Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_saxjycmdr",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Shopping",
+      "description": "Movie tickets",
+      "amount": 52,
+      "date": "2025-07-17T07:43:13.936Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_vvhrw46h6",
+      "user": "user_1754656908334_dr7qwz2ro",
+      "category": "Shopping",
+      "description": "Movie tickets",
+      "amount": 14,
+      "date": "2025-07-20T15:14:45.580Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_6ewa8atwo",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Transportation",
+      "description": "Netflix subscription",
+      "amount": 103,
+      "date": "2025-07-29T04:34:47.465Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_dzsildcuv",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Bills & Utilities",
+      "description": "Electricity bill",
+      "amount": 187,
+      "date": "2025-08-05T09:40:43.808Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_pwrd8uf6x",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Transportation",
+      "description": "Amazon purchase",
+      "amount": 79,
+      "date": "2025-07-30T01:58:55.593Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_tvewb4115",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Shopping",
+      "description": "Gym membership",
+      "amount": 125,
+      "date": "2025-07-24T00:24:16.381Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_1y4sebbrh",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Transportation",
+      "description": "Movie tickets",
+      "amount": 66,
+      "date": "2025-07-20T18:53:45.651Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_pdd9pcb5d",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Bills & Utilities",
+      "description": "Gym membership",
+      "amount": 70,
+      "date": "2025-07-14T12:15:36.525Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_1fg5lf415",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Shopping",
+      "description": "Gas station",
+      "amount": 183,
+      "date": "2025-08-10T23:36:14.340Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_sx4zeir3d",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Food & Dining",
+      "description": "Movie tickets",
+      "amount": 64,
+      "date": "2025-07-21T18:25:30.508Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_7ks3k4u7z",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Transportation",
+      "description": "Gas station",
+      "amount": 18,
+      "date": "2025-07-30T18:51:55.228Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_q53u53ge2",
+      "user": "user_1754656909298_th4jhw3ah",
+      "category": "Shopping",
+      "description": "Gas station",
+      "amount": 190,
+      "date": "2025-08-03T11:16:31.006Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_ms4pmn8sw",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Transportation",
+      "description": "Netflix subscription",
+      "amount": 108,
+      "date": "2025-07-31T12:23:41.611Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_hl411mfql",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Entertainment",
+      "description": "Phone bill",
+      "amount": 202,
+      "date": "2025-08-01T00:30:05.823Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_ystnwth35",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Transportation",
+      "description": "Electricity bill",
+      "amount": 134,
+      "date": "2025-08-02T20:18:40.082Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_cjbt38qih",
+      "user": "user_1754656910136_18do0jnqy",
+      "category": "Shopping",
+      "description": "Restaurant dinner",
+      "amount": 168,
+      "date": "2025-08-10T05:29:12.344Z",
+      "createdAt": "2025-08-11T11:07:17.520Z",
+      "updatedAt": "2025-08-11T11:07:17.520Z"
+    },
+    {
+      "_id": "exp_1754910437520_2zcujwh4y",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Entertainment",
+      "description": "Amazon purchase",
+      "amount": 196,
+      "date": "2025-07-25T21:53:08.099Z",
+      "createdAt": "2025-08-11T11:07:17.521Z",
+      "updatedAt": "2025-08-11T11:07:17.521Z"
+    },
+    {
+      "_id": "exp_1754910437521_69i3ik8cu",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Entertainment",
+      "description": "Amazon purchase",
+      "amount": 121,
+      "date": "2025-07-23T16:51:37.152Z",
+      "createdAt": "2025-08-11T11:07:17.521Z",
+      "updatedAt": "2025-08-11T11:07:17.521Z"
+    },
+    {
+      "_id": "exp_1754910437521_hefvz98pz",
+      "user": "user_1754656910817_c6ya53akn",
+      "category": "Shopping",
+      "description": "Netflix subscription",
+      "amount": 184,
+      "date": "2025-07-23T03:38:47.544Z",
+      "createdAt": "2025-08-11T11:07:17.521Z",
+      "updatedAt": "2025-08-11T11:07:17.521Z"
+    },
+    {
+      "_id": "exp_1754910437521_opjl4oqhx",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Entertainment",
+      "description": "Netflix subscription",
+      "amount": 35,
+      "date": "2025-07-17T07:12:55.960Z",
+      "createdAt": "2025-08-11T11:07:17.521Z",
+      "updatedAt": "2025-08-11T11:07:17.521Z"
+    },
+    {
+      "_id": "exp_1754910437521_dhq8appfy",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Transportation",
+      "description": "Grocery shopping",
+      "amount": 44,
+      "date": "2025-08-02T18:21:37.865Z",
+      "createdAt": "2025-08-11T11:07:17.521Z",
+      "updatedAt": "2025-08-11T11:07:17.521Z"
+    },
+    {
+      "_id": "exp_1754910437521_d4s6jk4jc",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Shopping",
+      "description": "Restaurant dinner",
+      "amount": 61,
+      "date": "2025-07-15T06:13:10.835Z",
+      "createdAt": "2025-08-11T11:07:17.521Z",
+      "updatedAt": "2025-08-11T11:07:17.521Z"
+    },
+    {
+      "_id": "exp_1754910437521_vocb7q6m9",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Transportation",
+      "description": "Phone bill",
+      "amount": 176,
+      "date": "2025-08-03T15:31:30.261Z",
+      "createdAt": "2025-08-11T11:07:17.521Z",
+      "updatedAt": "2025-08-11T11:07:17.521Z"
+    },
+    {
+      "_id": "exp_1754910437521_ah6ytnj0o",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Shopping",
+      "description": "Grocery shopping",
+      "amount": 32,
+      "date": "2025-07-26T16:14:14.746Z",
+      "createdAt": "2025-08-11T11:07:17.521Z",
+      "updatedAt": "2025-08-11T11:07:17.521Z"
+    },
+    {
+      "_id": "exp_1754910437521_3w4c8kt5l",
+      "user": "user_1754656911654_5ko60son9",
+      "category": "Food & Dining",
+      "description": "Coffee shop",
+      "amount": 137,
+      "date": "2025-08-05T01:28:28.243Z",
+      "createdAt": "2025-08-11T11:07:17.521Z",
+      "updatedAt": "2025-08-11T11:07:17.521Z"
+    }
+  ],
+  "categories": [
+    {
+      "_id": "cat_1754656911661_0",
+      "name": "Food & Dining",
+      "color": "#FF6B6B",
+      "icon": "🍕",
+      "isDefault": true,
+      "createdAt": "2025-08-08T12:41:51.661Z",
+      "updatedAt": "2025-08-08T12:41:51.661Z"
+    },
+    {
+      "_id": "cat_1754656911661_1",
+      "name": "Transportation",
+      "color": "#4ECDC4",
+      "icon": "🚗",
+      "isDefault": true,
+      "createdAt": "2025-08-08T12:41:51.661Z",
+      "updatedAt": "2025-08-08T12:41:51.661Z"
+    },
+    {
+      "_id": "cat_1754656911661_2",
+      "name": "Shopping",
+      "color": "#45B7D1",
+      "icon": "🛍️",
+      "isDefault": true,
+      "createdAt": "2025-08-08T12:41:51.661Z",
+      "updatedAt": "2025-08-08T12:41:51.661Z"
+    },
+    {
+      "_id": "cat_1754656911661_3",
+      "name": "Entertainment",
+      "color": "#96CEB4",
+      "icon": "🎬",
+      "isDefault": true,
+      "createdAt": "2025-08-08T12:41:51.661Z",
+      "updatedAt": "2025-08-08T12:41:51.661Z"
+    },
+    {
+      "_id": "cat_1754656911661_4",
+      "name": "Bills & Utilities",
+      "color": "#FFEAA7",
+      "icon": "💡",
+      "isDefault": true,
+      "createdAt": "2025-08-08T12:41:51.661Z",
+      "updatedAt": "2025-08-08T12:41:51.661Z"
+    }
+  ]
+}
